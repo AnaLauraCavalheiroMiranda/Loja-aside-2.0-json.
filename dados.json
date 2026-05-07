@@ -1,0 +1,59 @@
+[
+{
+        "nome" : "Matcha",
+        "produto" : "Matcha Vibes: A energia do chá verde com máxima cremosidade.",
+        "imagem" : "matcha.jpg",
+        "preco" : "R$ 24,00",
+        "descricao" : "Essa bebida é um delicioso Milkshake de Matcha da linha Good Day, que combina a intensidade equilibrada do chá verde (matcha) com uma cremosa base de leite. Para finalizar, o drink é decorado com uma generosa camada de creme batido (chantilly) e chispas de chocolate (granulados) nos sabores ao leite e branco, garantindo uma textura suave e um sabor levemente adocicado e refrescante."
+},
+{
+        "nome" : "Pure Matcha",
+        "produto" : "Pure Matcha Latte: O sabor autêntico sem açúcar.",
+        "imagem" : "matcha2.jpg",
+        "preco" : "R$ 22,00",
+        "descricao" :"Esta bebida é um irresistível Latte Matcha gelado, que une a sofisticação e a intensidade vibrante do puro chá verde japonês com uma base de leite extremamente cremosa e refrescante. Preparado sem adição de açúcares, o drink preserva o perfil herbáceo e autêntico do matcha, criando uma experiência equilibrada e revigorante. Servido com cubos de gelo que mantêm o frescor do início ao fim, ele apresenta um visual mesclado fascinante, sendo a escolha perfeita para quem busca energia e sabor de forma leve e natural."
+},
+{
+        "nome" : "Yogurt Shake",
+        "produto" : "Yogurt Shake: O clássico sabor natural em versão ultra cremosa.",
+        "imagem" : "yogurt.jpg",
+        "preco" : "R$ 24,00",
+        "descricao" : "sta bebida é um delicioso Milkshake de Yogurt da linha Good Day, que combina a leveza e o toque levemente ácido do yogurt natural com uma base de leite extremamente cremosa. Para finalizar, o drink é decorado com uma generosa camada de creme batido (chantilly) e chispas de chocolate (granulados) nos sabores ao leite e branco, garantindo uma textura suave e um sabor perfeitamente equilibrado entre o refrescante e o adocicado. É a escolha ideal para quem busca uma sobremesa gelada, rica e cheia de sabor."
+        
+},
+{
+        "nome" : "Sun-Kissed Mango",
+        "produto" : "Sun-Kissed Mango: O brilho da manga em um copo gelado.",
+        "imagem" : "mango.jpg",
+        "preco" : "R$ 19,00",
+        "descricao" : "Esta bebida é um vibrante Granizado de Mango da linha Good Day, que traz todo o sabor tropical e intenso da polpa natural de manga em uma base de água super refrescante. Com uma textura de raspadinha perfeitamente gelada, este drink destaca a doçura natural da fruta de forma leve e revigorante. Sem a adição de laticínios, ele oferece uma experiência cítrica e marcante, sendo a pedida ideal para hidratar e refrescar os dias mais quentes com um toque de energia natural."
+},
+{
+        "nome" : "Strawberry Clouds",
+        "produto" : "Strawberry Clouds: O doce balanço da fruta sob uma nuvem de espuma.",
+        "imagem" : "fresa.jpg",
+        "preco" : "R$ 18,00",
+        "descricao" : "Esta bebida é um encantador Latte de Morango (Fresa) da linha Good Day, que combina a doçura irresistível da polpa natural de fruta com a suavidade do leite frio. Para elevar a experiência, o drink é finalizado com um topping de espuma de leite leve e aerada, criando uma textura sedosa a cada gole. Com seu visual em tons de rosa vibrante e pedaços de polpa, este latte oferece um sabor frutado, refrescante e delicadamente equilibrado, sendo a escolha perfeita para um momento de prazer leve e gelado."
+},
+{
+        "nome" : "Latte Cloud",
+        "produto" : "Latte Cloud: O sabor do céu em cada gole.",
+        "imagem" : "cloud.jpg",
+        "preco" : "R$ 25,00",
+        "descricao" : "Esta bebida é o mágico Latte Cloud da linha Good Day, uma verdadeira obra de arte inspirada em um céu de verão. Ele combina uma cremosa base de leite com uma infusão especial de flor de campanita (que confere o tom azul natural) ou o divertido sabor chicle, criando uma experiência visual e gustativa única. Para completar o conceito, o drink é decorado internamente com ''nubes de crema'' (nuvens de creme), garantindo uma textura suave e um sabor levemente adocicado e nostálgico. É a escolha perfeita para quem busca uma bebida instagramável, refrescante e cheia de fantasia."
+},
+{
+        "nome" : "Milkshake Chicle Rosa",
+        "produto" : "Milkshake Chicle Rosa: O clássico sabor da infância.",
+        "imagem" : "chiclete.jpg",
+        "preco" : "R$ 24,00",
+        "descricao" : "Esta bebida é um vibrante e divertido Milkshake de Chicle da linha Good Day, que traz o sabor nostálgico e marcante do chiclete rosa em uma base de leite extremamente cremosa. Para elevar a experiência, o drink é coroado com uma generosa camada de creme batido (chantilly) e decorado com chispas de chocolate (granulados) nos sabores ao leite e branco. Com sua cor rosa intensa e textura suave, este milkshake oferece um sabor docinho e refrescante, sendo a escolha perfeita para quem deseja uma sobremesa lúdica, alegre e cheia de personalidade."
+},
+{
+        "nome" : "Pure Blue",
+        "produto" : "Pure Blue: Limão real com um toque tropical.",
+        "imagem" : "limonada.jpg",
+        "preco" : "R$ 13,00",
+        "descricao" : "Esta bebida é a refrescante Limonada Azul da linha Good Day, uma explosão de frescor que combina o sabor cítrico do suco de limão natural com o toque exótico do xarope de blue curacao. Preparada com água mineral ou gaseificada, ela apresenta um visual borbulhante e um degradê oceânico irresistível. Servida com bastante gelo, esta limonada equilibra perfeitamente a acidez do fruto com a doçura do xarope, sendo a pedida definitiva para quem busca uma bebida leve, vibrante e extremamente gelada para saciar a sede."
+}
+]
